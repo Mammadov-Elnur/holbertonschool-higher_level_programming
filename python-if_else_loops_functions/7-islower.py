@@ -2,7 +2,7 @@
 islower = __import__('7-islower').islower
 
 def islower(c):
-	if "A"<=c<="Z" or "0"<=c<="9":
+	if c<chr(91):
 		return False
 	else:
 		return True
